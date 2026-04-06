@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 541d4f7a935cbaf49a8ccc826be6d144, type: 3}
+  m_Name: Egg
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemName: Egg
+  price: 0
+  weight: 0.2
+  modelPrefab: {fileID: 8198814373193077284, guid: 91d578114958b3647b4a53c10ab22fc6, type: 3}
+  boxPrefab: {fileID: 7265813955864544585, guid: 48975a8f7e5e09844936e66f6c1bb91e, type: 3}
+  stackable: 1
+  maxStack: 99

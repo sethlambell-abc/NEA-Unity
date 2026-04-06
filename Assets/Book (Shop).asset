@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf1d4e8890f41f94a8d5a958c30e8e67, type: 3}
+  m_Name: Book (Shop)
+  m_EditorClassIdentifier: Assembly-CSharp::ShopItemData
+  itemName: Book
+  price: 15
+  boxPrefab: {fileID: 6702946017744952388, guid: 30b0dc03d6994924dbcdedd7fff03161, type: 3}
+  itemPrefab: {fileID: 6979698763594384364, guid: 6153795c9b13bed4c86be94df95c26e2, type: 3}

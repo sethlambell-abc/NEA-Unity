@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 40c765bd8ed95f04aa207b117ac135b3
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - shelfPrefab: {fileID: 2827258368620888175, guid: 5bdfffb1d19d95e4584e4e59d3b6f4cf, type: 3}
+  - spawnPoint: {fileID: 1498204773313894392, guid: 0edce842c22d9ac42b59a2ee2ab63be5, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

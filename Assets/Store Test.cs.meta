@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: a4c7ae3b94bfd58489fc48da623acf41
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - appleData: {fileID: 11400000, guid: fcf83b3a9e75883468ff9bf7d83fb76c, type: 2}
+  - boxData: {fileID: 11400000, guid: 918ae1a6fee26bd4cb8c0ced59b8c314, type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
